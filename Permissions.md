@@ -1,5 +1,5 @@
 1. SuperAdmin
-SuperAdmin@imcp.com SuperAdmin123
+- SuperAdmin@imcp.com SuperAdmin123
 
 - Manage Permissions
 - Manage Company Details
